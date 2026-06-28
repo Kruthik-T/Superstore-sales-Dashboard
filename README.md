@@ -39,8 +39,8 @@ This project analyzes Superstore sales data using Python and Power BI. The dashb
 ---
 
 ## 📊 Dashboard Preview
+<img width="1920" height="1020" alt="dashboard" src="https://github.com/user-attachments/assets/81f8ef1e-2f22-4bae-9a39-cb0d4964f9e6" />
 
-> Add your dashboard screenshot here.
 
 ---
 
